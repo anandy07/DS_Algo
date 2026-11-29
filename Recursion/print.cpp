@@ -1,17 +1,25 @@
 #include<iostream>
 using namespace std;
 
-void printName(int &cnt){
-    if(cnt == 5){
+// void printName(int &cnt){
+//     if(cnt == 5){
+//         return;
+//     }
+//     cout << "Virat Kohli" << endl;
+//     cnt++;
+//     printName(cnt);
+// }
+
+void fun(int i, int sum){
+    if(i < 1){
+        cout << sum << endl;
         return;
     }
-    cout << "Virat Kohli" << endl;
-    cnt++;
-    printName(cnt);
+    fun(i-1, sum + i);
+
 }
  
 int main(){
-    int cnt=0;
-    printName(cnt);
+    fun(3,0);
 
 }
